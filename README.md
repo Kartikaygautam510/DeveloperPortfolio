@@ -37,3 +37,11 @@ Data fetched with `curl` and filtered with `jq`. See [github_profile.json](API/g
 ![GitHub profile](Screenshots/github_profile.png)
 
 ![LinkedIn profile](Screenshots/linkedin_profile.png)
+
+## Screenshots
+
+![Backup](Screenshots/backup_demo.png)
+
+![GitHub](Screenshots/github_profile.png)
+
+![LinkedIn](Screenshots/linkedin_profile.png)
