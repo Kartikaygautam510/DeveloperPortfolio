@@ -3,11 +3,11 @@
 # Description: Prints a formatted system information report
 
 NAME="Kartikay Gautam"
-ROLL="2601227005
+ROLL="2601227005"
 
 echo "=================================================="
 echo " System Report | $NAME | Roll No: $ROLL | $(date)"
-Echo "=================================================="
+echo "=================================================="
 echo
 echo "--- CPU ---"
 lscpu | grep -E "Model name|^CPU\(s\):"

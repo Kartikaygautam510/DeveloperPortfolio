@@ -1,0 +1,19 @@
+==================================================
+ System Report | Kartikay Gautam | Roll No: 2601227005 | Mon Nov 30 07:44:34 AM EST 2026
+==================================================
+
+--- CPU ---
+CPU(s):                                  4
+Model name:                              13th Gen Intel(R) Core(TM) i5-1334U
+
+--- Memory ---
+Total: 1.9Gi   Used: 778Mi
+
+--- Top 3 processes by CPU usage ---
+PID    USER      %CPU   COMMAND
+   1040 root      3.3 Xorg
+   2592 kali      0.7 qterminal
+   1433 kali      0.7 xfwm4
+
+==================================================
+Report generated successfully.
